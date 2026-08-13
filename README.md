@@ -1,9 +1,15 @@
 # Model Router · 多模型路由代理
 
-![License](https://img.shields.io/badge/license-MIT-green) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![GitHub stars](https://img.shields.io/github/stars/wholegale39/model-router)
+![License](https://img.shields.io/badge/license-MIT-green) ![Python](https://img.shields.io/badge/python-3.10+-blue) ![CI](https://img.shields.io/github/actions/workflow/status/wholegale39/model-router/ci.yml) ![GitHub stars](https://img.shields.io/github/stars/wholegale39/model-router)
 
+> OpenAI 兼容 API 代理——根据规则自动将请求路由到不同后端模型。支持 DeepSeek、OpenAI、OpenRouter 及任意 OpenAI 兼容服务。
 
-OpenAI 兼容 API 代理——根据规则自动将请求路由到不同后端模型。支持 DeepSeek、OpenAI、OpenRouter，以及任意 OpenAI 兼容服务。
+## ✨ 亮点
+
+- 🔀 **透明路由** — Agent 只认 localhost:8771，路由器决定发到哪个后端
+- 🛡️ **自动 fallback** — 后端挂了自动切备用模型，调用不中断
+- 💰 **成本统计** — 按模型统计 token 消耗，账目一目了然
+
 
 ## 为什么做这个？
 
